@@ -119,6 +119,10 @@ b,strong{color:var(--text);font-weight:600}
 .points{display:grid;gap:8px;margin:2px 0}
 .points li{position:relative;padding-left:20px;color:var(--muted);font-size:15px}
 .points li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--grad)}
+.card-actions{display:flex;gap:8px;align-items:center}
+.card-btn{position:relative;z-index:2;height:36px;padding:0 14px;display:inline-flex;align-items:center;border-radius:99px;border:1px solid var(--line-2);color:var(--muted);font:500 12px var(--mono);transition:color .25s,border-color .25s}
+.card-btn:hover,.card-btn:focus-visible{color:var(--text);border-color:var(--acc)}
+.card-live{width:auto;height:36px;padding:0 14px;border-radius:99px;display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .chips li{font:500 12px var(--mono);color:var(--text);padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
 
