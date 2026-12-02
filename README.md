@@ -1,91 +1,33 @@
-# 🩸 Venkatesh Sharma — Personal Portfolio
+# venkatesh.dev: Personal Portfolio
 
-## 🌐 Live Demo
+**Live:** https://venkateshsharma-portfolio.netlify.app
 
-https://venkateshsharma-portfolio.netlify.app/
+My personal site: featured projects, research, toolkit and contact details.
 
----
+## Built with
 
-## 📌 Project Overview
+- Plain **HTML, CSS and vanilla JavaScript**, with no frameworks and no build step
+- Responsive bento-grid layout that works from 375 px phones to wide desktops
+- Small touches: scroll-triggered reveals, a cursor spotlight on cards, animated recommendation bars and an ECG waveform, and a copy-email button
+- Accessibility: semantic landmarks, a skip link, visible focus rings, and `prefers-reduced-motion` support
+- Performance: one compressed WebP portrait (~46 KB), an SVG favicon, system-font fallbacks and no JS dependencies
 
-This is my personal dark-themed portfolio website built using pure HTML and CSS.
+## Structure
 
-The portfolio is designed with a structured, minimal, cinematic aesthetic — focusing on clarity, discipline, and precision in both design and content. It showcases selected engineering projects, technical skills, and long-term vision as a software engineer.
+```
+index.html     Page content and sections
+style.css      Design tokens, layout and responsive rules
+script.js      Reveal-on-scroll, active nav link, card spotlight, copy email
+assets/        Portrait (WebP + JPG fallback), favicon
+```
 
----
+## Run locally
 
-## 🚀 Features
+```bash
+python -m http.server 8000
+# open http://localhost:8000
+```
 
-* 🖥 Split hero layout with cinematic portrait
-* 🎯 Smooth scroll navigation
-* 🩸 Structured “Code” philosophy section
-* 📊 Highlighted engineering projects
-* 🛠 Categorized technical skills
-* 📱 Fully responsive layout
-* ⚡ Clean semantic HTML structure
-* 🎨 Custom typography using Space Grotesk & Inter
+## Deploy
 
----
-
-## 🛠 Tech Stack
-
-* HTML5 (Semantic Markup)
-* CSS3 (Flexbox & Grid)
-* Google Fonts (Space Grotesk, Inter)
-* Git & GitHub
-* Netlify (Deployment)
-
-No JavaScript used.
-
----
-
-## 📷 Screenshots
-
-<img src="assets/Screenshot 2026-02-24 161528.png" alt="Portfolio Preview" width="100%" />
-
----
-
-## 🎯 Key Highlights
-
-* Reinforcement Learning–based L1 Cache Replacement Simulator
-* IEEE-accepted Fake News Detection ML System
-* Full-stack Food Donation Platform (AnnaDaatha)
-* Strong foundation in Computer Science fundamentals
-
----
-
-## 📦 Deployment
-
-Deployed using **Netlify**.
-
-Steps followed:
-
-1. Project pushed to GitHub
-2. Netlify connected to repository
-3. Automatic deployment enabled
-4. Continuous deployment on every push
-
----
-
-## 💡 Future Improvements
-
-* Add subtle scroll animations
-* Improve SEO optimization
-* Add custom domain
-* Integrate contact form backend
-* Add project case-study pages
-
----
-
-## 🙌 Author
-
-**Venkatesh Sharma**
-
-GitHub: https://github.com/venkateshsharma7  
-LinkedIn: https://linkedin.com/in/venkateshvellala  
-
----
-
-## ⭐ If You Like This Project
-
-Give it a ⭐ on GitHub — it helps!
+Static files, deployed on Netlify.
