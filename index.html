@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Venkatesh Sharma: Full-Stack Developer</title>
-  <meta name="description" content="Venkatesh Sharma: full-stack developer (React, Node.js, Python) and ECE undergrad at Amrita Vishwa Vidyapeetham, class of 2027.">
-  <meta name="theme-color" content="#0a192f">
+  <meta name="description" content="Venkatesh Sharma: full-stack developer (React, Node.js, Python) and ECE undergrad at Amrita Vishwa Vidyapeetham, class of 2027. Projects, research and contact.">
+  <meta name="theme-color" content="#09090b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Venkatesh Sharma: Full-Stack Developer">
   <meta property="og:description" content="I build full-stack products and the ML behind them. React · Node.js · Python.">
@@ -14,223 +14,273 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=NTR&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-  <!-- NAV -->
-  <header class="nav" id="nav">
+  <header class="nav" id="top">
     <div class="nav-inner">
-      <a class="nav-name" href="#home">Venkatesh Sharma</a>
+      <a class="brand" href="#top" aria-label="Venkatesh Sharma, home">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <span>venkatesh<span class="dim">.dev</span></span>
+      </a>
       <nav aria-label="Primary">
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
           <li><a href="#research">Research</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#about">About</a></li>
         </ul>
       </nav>
-      <ul class="nav-icons">
-        <li><a href="mailto:sharmavenkat765@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></a></li>
-        <li><a href="https://github.com/venkateshsharma7" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg></a></li>
-        <li><a href="https://linkedin.com/in/venkateshvellala" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.3 18.3V10H5.7v8.3h2.6ZM7 8.9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm11.3 9.4v-4.6c0-2.4-1.3-3.6-3.1-3.6-1.4 0-2.1.8-2.4 1.3V10h-2.6v8.3h2.6v-4.4c0-1.2.2-2.3 1.7-2.3 1.4 0 1.4 1.3 1.4 2.4v4.3h2.4Z"/></svg></a></li>
-      </ul>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <a class="btn btn-sm btn-primary" href="#contact">Get in touch</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- INTRO -->
-    <section class="intro" id="home">
-      <canvas id="wave" aria-hidden="true"></canvas>
-      <div class="intro-content">
-        <h1 class="intro-title">hello, i'm <span class="accent" id="typed" data-text="venkatesh">venkatesh</span><span class="caret" aria-hidden="true">|</span></h1>
-        <p class="intro-sub">Full-stack developer and ECE undergrad at Amrita Vishwa Vidyapeetham. I build React, Node.js and Python apps end to end, and I like the problems where software meets signals and machine learning.</p>
-        <a class="intro-btn" href="mailto:sharmavenkat765@gmail.com">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
-          Get in touch
-        </a>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <h2 class="section-header reveal"><span class="section-title">/ about me</span></h2>
-      <div class="about">
-        <div class="about-text reveal">
-          <p>I'm a final-year <b class="accent">Electronics &amp; Communication Engineering</b> student at <b class="accent">Amrita Vishwa Vidyapeetham</b> (class of 2027), and I'm looking for a final-semester internship where I can own a real product end to end.</p>
-          <p>Most of what I build is <b class="accent">full-stack</b>: React frontends, Express or Flask APIs, MongoDB, real-time features with Socket.IO, and Docker-based deployments. My ECE background pulls me toward the layer underneath, like wavelet compression, reinforcement learning and computer vision.</p>
-          <p>Here are some technologies I've been working with:</p>
-          <ul class="tech-list">
-            <li>JavaScript (ES6+)</li><li>Python</li>
-            <li>React</li><li>Node.js / Express</li>
-            <li>Flask</li><li>MongoDB</li>
-            <li>Socket.IO</li><li>Docker</li>
-            <li>OpenCV / NumPy</li><li>scikit-learn</li>
-          </ul>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="status"><span class="pulse" aria-hidden="true"></span>Open to internships · 2027</p>
+        <h1>I build full-stack products <span class="grad">and the ML behind them.</span></h1>
+        <p class="lede">
+          I'm <strong>Venkatesh Sharma</strong>, an ECE undergrad at Amrita Vishwa Vidyapeetham (class of 2027).
+          I ship React, Node.js and Python apps end to end: data model, real-time APIs, UI and deployment.
+          I'm drawn to problems where software meets signals and machine learning.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">View my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://github.com/venkateshsharma7" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+            GitHub
+          </a>
         </div>
-        <figure class="about-photo reveal">
+        <dl class="stats">
+          <div><dt>Shipped projects</dt><dd>5<span>on GitHub</span></dd></div>
+          <div><dt>Research</dt><dd>1<span>IEEE-accepted paper</span></dd></div>
+          <div><dt>Core stack</dt><dd class="mono-dd">React · Node · Python</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal">
+        <figure class="portrait">
           <picture>
             <source srcset="assets/venkatesh.webp" type="image/webp">
-            <img src="assets/venkatesh.jpg" alt="Portrait of Venkatesh Sharma" width="600" height="810">
+            <img src="assets/venkatesh.jpg" alt="Portrait of Venkatesh Sharma" width="600" height="810" fetchpriority="high">
           </picture>
+          <figcaption class="terminal">
+            <div class="term-bar"><i></i><i></i><i></i><span>~/venkatesh</span></div>
+            <code><span class="c-mut">$</span> whoami<br>
+            <span class="c-acc">full-stack</span> · <span class="c-acc2">ml</span> · <span class="c-acc3">signals</span><br>
+            <span class="c-mut">$</span> status<br>open to internships<span class="caret" aria-hidden="true"></span></code>
+          </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- RESEARCH (tabs) -->
-    <section class="section" id="research">
-      <h2 class="section-header reveal"><span class="section-title">/ research &amp; more</span></h2>
-      <div class="tabs reveal">
-        <div class="tab-list" role="tablist" aria-label="Research and other work">
-          <button role="tab" id="t-1" aria-controls="p-1" aria-selected="true">Fake News</button>
-          <button role="tab" id="t-2" aria-controls="p-2" aria-selected="false" tabindex="-1">Cache RL</button>
-          <button role="tab" id="t-3" aria-controls="p-3" aria-selected="false" tabindex="-1">AnnaDaatha</button>
-          <span class="tab-indicator" aria-hidden="true"></span>
-        </div>
-        <div class="tab-panels">
-          <div class="tab-panel" role="tabpanel" id="p-1" aria-labelledby="t-1">
-            <h3>Fake News Detector <span class="accent">@ IEEE</span></h3>
-            <p class="tab-meta">Accepted paper · NLP</p>
-            <ul class="arrow-list">
-              <li>Built an end-to-end NLP pipeline with TF-IDF features and a Random Forest classifier, reaching 85–94% accuracy across datasets.</li>
-              <li>Added multilingual text preprocessing so the model handles more than English input.</li>
-              <li>Served predictions through a Flask inference API.</li>
-            </ul>
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React</span><span>Node.js</span><span>Express</span><span>Python</span><span>Flask</span><span>MongoDB</span><span>Socket.IO</span><span>Docker</span><span>OpenCV</span><span>NumPy</span><span>Reinforcement Learning</span><span>Signal Processing</span><span>Tailwind CSS</span><span>REST APIs</span>
+        <span>React</span><span>Node.js</span><span>Express</span><span>Python</span><span>Flask</span><span>MongoDB</span><span>Socket.IO</span><span>Docker</span><span>OpenCV</span><span>NumPy</span><span>Reinforcement Learning</span><span>Signal Processing</span><span>Tailwind CSS</span><span>REST APIs</span>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section id="work" class="section container">
+      <header class="section-head reveal">
+        <p class="eyebrow">01 · Selected work</p>
+        <h2>Things I've built and shipped</h2>
+        <p class="section-sub">Each one is open source. Every repo has a README covering the architecture, setup and the decisions behind it.</p>
+      </header>
+
+      <div class="bento">
+        <!-- MyPOV -->
+        <article class="card card-xl reveal">
+          <div class="card-top">
+            <span class="tag">Full-stack · Recommender</span>
+            <a class="card-link" href="https://github.com/venkateshsharma7/MyPOV" target="_blank" rel="noopener" aria-label="MyPOV on GitHub">↗</a>
           </div>
-          <div class="tab-panel" role="tabpanel" id="p-2" aria-labelledby="t-2" hidden>
-            <h3>L1 Cache Replacement <span class="accent">@ RL</span></h3>
-            <p class="tab-meta">Systems · Reinforcement learning</p>
-            <ul class="arrow-list">
-              <li>Wrote a Python L1 cache simulator with a tabular Q-learning replacement policy.</li>
-              <li>Designed state features from access stride, recency and frequency.</li>
-              <li>Beat LRU by up to 5% on mixed workloads.</li>
-            </ul>
+          <h3>MyPOV</h3>
+          <p>A social platform for movie lovers: log films, write your take, follow friends, chat in group "spaces" and get recommendations that learn from your own reviews.</p>
+          <ul class="points">
+            <li>Content-based recommender: <b>TF-IDF vectors + cosine similarity</b>, weighted by your ratings, with optional Gemini re-ranking</li>
+            <li>JWT auth, bcrypt, Helmet, per-route rate limits and validated inputs</li>
+            <li>Tested with <b>Jest + Supertest</b> (API) and <b>Vitest</b> (UI)</li>
+          </ul>
+          <div class="viz viz-reco" aria-hidden="true">
+            <div class="reco-row"><span class="reco-title">Interstellar</span><span class="bar" style="--w:94%"></span><span class="score">0.94</span></div>
+            <div class="reco-row"><span class="reco-title">Arrival</span><span class="bar" style="--w:88%"></span><span class="score">0.88</span></div>
+            <div class="reco-row"><span class="reco-title">Contact</span><span class="bar" style="--w:79%"></span><span class="score">0.79</span></div>
+            <div class="reco-row"><span class="reco-title">Gravity</span><span class="bar" style="--w:71%"></span><span class="score">0.71</span></div>
           </div>
-          <div class="tab-panel" role="tabpanel" id="p-3" aria-labelledby="t-3" hidden>
-            <h3>AnnaDaatha <span class="accent">@ Social good</span></h3>
-            <p class="tab-meta">Full-stack · Food donation platform</p>
-            <ul class="arrow-list">
-              <li>Built a food donation system with a Flask backend and a MongoDB database.</li>
-              <li>Added authentication, food listings, expiry tracking and a management dashboard.</li>
-              <li>Styled the interface with Tailwind CSS.</li>
-            </ul>
+          <ul class="chips"><li>React 19</li><li>Express 5</li><li>MongoDB</li><li>Tailwind</li><li>Gemini API</li></ul>
+        </article>
+
+        <!-- CricKing -->
+        <article class="card card-tall reveal">
+          <div class="card-top">
+            <span class="tag">Real-time</span>
+            <a class="card-link" href="https://github.com/venkateshsharma7/cric-king2.0" target="_blank" rel="noopener" aria-label="CricKing 2.0 on GitHub">↗</a>
           </div>
-        </div>
+          <h3>CricKing 2.0</h3>
+          <p>A platform for local cricket: create teams, book grounds, schedule matches and score them <b>ball by ball, live</b>.</p>
+          <div class="viz viz-score" aria-hidden="true">
+            <div class="score-head"><span class="live">● LIVE</span><span>Over 14.3</span></div>
+            <div class="score-main">127<span>/4</span></div>
+            <div class="balls"><i>1</i><i>4</i><i>0</i><i class="w">W</i><i>6</i><i class="now">·</i></div>
+            <div class="score-foot">socket.emit('scoreUpdated')</div>
+          </div>
+          <p class="small">Each match is a Socket.IO room. When the scorer records a ball, the server saves it and broadcasts the new score to every viewer, with no refresh.</p>
+          <ul class="chips"><li>React</li><li>Socket.IO</li><li>Express</li><li>MongoDB</li></ul>
+        </article>
+
+        <!-- Multirate -->
+        <article class="card card-wide reveal">
+          <div class="card-top">
+            <span class="tag">ML · Signal processing</span>
+            <a class="card-link" href="https://github.com/venkateshsharma7/Multirate_Project" target="_blank" rel="noopener" aria-label="Multirate RL Compression on GitHub">↗</a>
+          </div>
+          <div class="split">
+            <div>
+              <h3>Adaptive Compression with RL</h3>
+              <p>A Q-learning agent that learns which wavelet compression settings to use for each sensor signal (ECG, accelerometer, temperature) out of 24 possible actions, balancing compression against reconstruction error.</p>
+              <div class="metrics">
+                <div><b>12.84×</b><span>ECG compression<br>vs 10.72× best fixed</span></div>
+                <div><b>~3×</b><span>lower error on<br>smooth signals</span></div>
+              </div>
+              <ul class="chips"><li>Python</li><li>PyWavelets</li><li>Flask</li><li>React + Recharts</li><li>Docker</li></ul>
+            </div>
+            <svg class="viz viz-wave" viewBox="0 0 320 140" aria-hidden="true">
+              <defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#7cf7d4"/><stop offset="1" stop-color="#8b7bff"/></linearGradient></defs>
+              <path class="wave-orig" d="M0 80 L30 80 L40 78 L48 84 L54 20 L60 120 L66 74 L80 80 L120 80 L130 78 L138 84 L144 20 L150 120 L156 74 L170 80 L210 80 L220 78 L228 84 L234 20 L240 120 L246 74 L260 80 L300 80 L310 78 L320 82"/>
+              <path class="wave-rec" d="M0 82 L30 81 L40 79 L48 82 L54 28 L60 112 L66 76 L80 81 L120 81 L130 79 L138 82 L144 28 L150 112 L156 76 L170 81 L210 81 L220 79 L228 82 L234 28 L240 112 L246 76 L260 81 L300 81 L310 79 L320 81"/>
+              <text x="0" y="136">original</text><text x="70" y="136" class="t-acc">reconstructed (haar · L4 · soft)</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Slice of life -->
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="tag">AI · Product</span>
+            <a class="card-link" href="https://github.com/venkateshsharma7/sliceoflife" target="_blank" rel="noopener" aria-label="Slice of Life AI on GitHub">↗</a>
+          </div>
+          <h3>Slice of Life AI</h3>
+          <p>A habit tracker with a Gemini-powered coach that gives a daily verdict, plus cloud sync across devices.</p>
+          <p class="small">The backend runs on Node's built-in <code>http</code> module, with only one runtime dependency. Passwords are hashed with scrypt, and session tokens are stored as SHA-256 hashes.</p>
+          <ul class="chips"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Gemini</li></ul>
+        </article>
+
+        <!-- EcoSpray -->
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="tag">Computer vision</span>
+            <a class="card-link" href="https://github.com/venkateshsharma7/Ecospray" target="_blank" rel="noopener" aria-label="EcoSpray on GitHub">↗</a>
+          </div>
+          <h3>EcoSpray</h3>
+          <p>Upload a leaf photo and get a pest-damage severity score and a pesticide dose for your field size.</p>
+          <p class="small">OpenCV colour masks in HSV space separate chewing, sucking and discoloration damage. A Flask API serves the results to a live dashboard.</p>
+          <ul class="chips"><li>Flask</li><li>OpenCV</li><li>NumPy</li><li>MongoDB</li></ul>
+        </article>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <h2 class="section-header reveal"><span class="section-title">/ projects</span><a class="view-all" href="https://github.com/venkateshsharma7?tab=repositories" target="_blank" rel="noopener">View all on GitHub <span aria-hidden="true">⟶</span></a></h2>
-
-      <!-- Featured carousel -->
-      <div class="carousel reveal" aria-roledescription="carousel" aria-label="Featured projects">
-        <div class="slides">
-          <article class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
-            <div class="slide-art art-reco" aria-hidden="true">
-              <div class="reco-row"><span>Interstellar</span><i style="--w:94%"></i><b>0.94</b></div>
-              <div class="reco-row"><span>Arrival</span><i style="--w:88%"></i><b>0.88</b></div>
-              <div class="reco-row"><span>Contact</span><i style="--w:79%"></i><b>0.79</b></div>
-              <div class="reco-row"><span>Gravity</span><i style="--w:71%"></i><b>0.71</b></div>
-            </div>
-            <div class="slide-caption">
-              <h3>MyPOV</h3>
-              <p>A social movie-review platform with a TF-IDF + cosine-similarity recommender, Gemini re-ranking, group chat spaces, and Jest/Vitest tests.</p>
-              <p class="slide-tech">React · Express · MongoDB · Tailwind</p>
-              <a href="https://github.com/venkateshsharma7/MyPOV" target="_blank" rel="noopener" aria-label="MyPOV on GitHub" class="slide-link"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-            </div>
-          </article>
-          <article class="slide" aria-roledescription="slide" aria-label="2 of 3">
-            <div class="slide-art art-score" aria-hidden="true">
-              <div class="sc-head"><span class="live">● LIVE</span><span>Over 14.3</span></div>
-              <div class="sc-main">127<span>/4</span></div>
-              <div class="sc-balls"><i>1</i><i>4</i><i>0</i><i class="w">W</i><i>6</i><i class="now">·</i></div>
-            </div>
-            <div class="slide-caption">
-              <h3>CricKing 2.0</h3>
-              <p>A local cricket platform with teams, ground bookings, and ball-by-ball live scoring pushed to every viewer over Socket.IO rooms.</p>
-              <p class="slide-tech">React · Socket.IO · Express · MongoDB</p>
-              <a href="https://github.com/venkateshsharma7/cric-king2.0" target="_blank" rel="noopener" aria-label="CricKing 2.0 on GitHub" class="slide-link"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-            </div>
-          </article>
-          <article class="slide" aria-roledescription="slide" aria-label="3 of 3">
-            <div class="slide-art art-wave" aria-hidden="true">
-              <svg viewBox="0 0 320 120" preserveAspectRatio="none">
-                <path class="w-orig" d="M0 70 L30 70 L40 68 L48 74 L54 14 L60 108 L66 64 L80 70 L120 70 L130 68 L138 74 L144 14 L150 108 L156 64 L170 70 L210 70 L220 68 L228 74 L234 14 L240 108 L246 64 L260 70 L300 70 L310 68 L320 72"/>
-                <path class="w-rec" d="M0 72 L30 71 L40 69 L48 72 L54 22 L60 100 L66 66 L80 71 L120 71 L130 69 L138 72 L144 22 L150 100 L156 66 L170 71 L210 71 L220 69 L228 72 L234 22 L240 100 L246 66 L260 71 L300 71 L310 69 L320 71"/>
-              </svg>
-              <div class="wave-stat"><b>12.84×</b> ECG compression vs 10.72× best fixed setting</div>
-            </div>
-            <div class="slide-caption">
-              <h3>Adaptive Compression with RL</h3>
-              <p>A Q-learning agent that chooses wavelet compression settings for each sensor signal, shown on a live React dashboard and shipped as a Docker image.</p>
-              <p class="slide-tech">Python · PyWavelets · Flask · React · Docker</p>
-              <a href="https://github.com/venkateshsharma7/Multirate_Project" target="_blank" rel="noopener" aria-label="Multirate project on GitHub" class="slide-link"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-            </div>
-          </article>
-        </div>
-        <button class="car-btn prev" type="button" aria-label="Previous project">‹</button>
-        <button class="car-btn next" type="button" aria-label="Next project">›</button>
-        <div class="dots" role="group" aria-label="Choose slide">
-          <button type="button" aria-label="Slide 1" aria-current="true"></button>
-          <button type="button" aria-label="Slide 2"></button>
-          <button type="button" aria-label="Slide 3"></button>
-        </div>
+    <!-- RESEARCH -->
+    <section id="research" class="section container">
+      <header class="section-head reveal">
+        <p class="eyebrow">02 · Research &amp; other work</p>
+        <h2>Beyond the web stack</h2>
+      </header>
+      <div class="list">
+        <article class="row reveal">
+          <div class="row-meta"><span class="badge badge-ieee">IEEE · Accepted</span></div>
+          <div class="row-body">
+            <h3>Fake News Detector</h3>
+            <p>An end-to-end NLP pipeline using TF-IDF features and a Random Forest classifier, reaching 85–94% accuracy across datasets. It's served through a Flask inference API with multilingual preprocessing.</p>
+          </div>
+          <ul class="chips row-chips"><li>scikit-learn</li><li>NLP</li><li>Flask</li></ul>
+        </article>
+        <article class="row reveal">
+          <div class="row-meta"><span class="badge">Systems · RL</span></div>
+          <div class="row-body">
+            <h3>RL-based L1 Cache Replacement Simulator</h3>
+            <p>A Python L1 cache simulator with a tabular Q-learning replacement policy that uses stride, recency and frequency features. It performs up to 5% better than LRU on mixed workloads.</p>
+          </div>
+          <ul class="chips row-chips"><li>Python</li><li>NumPy</li><li>pandas</li></ul>
+        </article>
+        <article class="row reveal">
+          <div class="row-meta"><span class="badge">Full-stack · Social good</span></div>
+          <div class="row-body">
+            <h3>AnnaDaatha: Food Donation Platform</h3>
+            <p>A donation platform with authentication, food listings, expiry tracking and a management dashboard.</p>
+          </div>
+          <ul class="chips row-chips"><li>Flask</li><li>MongoDB</li><li>Tailwind</li></ul>
+        </article>
       </div>
+    </section>
 
-      <!-- Card grid -->
-      <ul class="project-grid">
-        <li class="project-card reveal">
-          <div class="pc-top">
-            <svg class="folder" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.6l2 2h8.4A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"/></svg>
-            <a href="https://github.com/venkateshsharma7/sliceoflife" target="_blank" rel="noopener" aria-label="Slice of Life AI on GitHub"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-          </div>
-          <h3>Slice of Life AI</h3>
-          <p>A habit tracker with a Gemini coach and cloud sync. The backend is a one-dependency Node server with scrypt password hashing and hashed session tokens.</p>
-          <p class="pc-tech">React, Node.js, MongoDB, Gemini</p>
-        </li>
-        <li class="project-card reveal">
-          <div class="pc-top">
-            <svg class="folder" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.6l2 2h8.4A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"/></svg>
-            <a href="https://github.com/venkateshsharma7/Ecospray" target="_blank" rel="noopener" aria-label="EcoSpray on GitHub"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-          </div>
-          <h3>EcoSpray</h3>
-          <p>Upload a leaf photo and get a pest-damage severity score from OpenCV colour masks, plus a pesticide dose for your field size.</p>
-          <p class="pc-tech">Python (Flask), OpenCV, NumPy, MongoDB</p>
-        </li>
-        <li class="project-card reveal">
-          <div class="pc-top">
-            <svg class="folder" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.6l2 2h8.4A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"/></svg>
-            <a href="https://github.com/venkateshsharma7/venkatesh-portfolio" target="_blank" rel="noopener" aria-label="This portfolio on GitHub"><svg viewBox="0 0 16 16"><use href="#gh"/></svg></a>
-          </div>
-          <h3>This Portfolio</h3>
-          <p>Hand-built with no frameworks: a canvas particle ECG wave, a typewriter intro, accessible tabs and a carousel, all in under 7 KB of JavaScript.</p>
-          <p class="pc-tech">HTML, CSS, JavaScript, Canvas</p>
-        </li>
-      </ul>
+    <!-- STACK -->
+    <section id="stack" class="section container">
+      <header class="section-head reveal">
+        <p class="eyebrow">03 · Toolkit</p>
+        <h2>What I work with</h2>
+      </header>
+      <div class="stack-grid">
+        <div class="stack-card reveal"><h3>Frontend</h3><ul><li>React</li><li>JavaScript</li><li>Vite</li><li>Tailwind CSS</li><li>HTML &amp; CSS</li><li>Recharts</li></ul></div>
+        <div class="stack-card reveal"><h3>Backend</h3><ul><li>Node.js</li><li>Express</li><li>Flask</li><li>REST APIs</li><li>Socket.IO</li><li>JWT auth</li></ul></div>
+        <div class="stack-card reveal"><h3>ML &amp; data</h3><ul><li>Python</li><li>NumPy · pandas</li><li>scikit-learn</li><li>OpenCV</li><li>PyWavelets</li><li>TF-IDF / NLP</li></ul></div>
+        <div class="stack-card reveal"><h3>Data &amp; deploy</h3><ul><li>MongoDB</li><li>Docker</li><li>Git</li><li>Render</li><li>Netlify</li><li>Jest · Vitest</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container about">
+      <header class="section-head reveal">
+        <p class="eyebrow">04 · About</p>
+        <h2>From signals to software</h2>
+      </header>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I study Electronics &amp; Communication Engineering, and much of my time goes into building software. That background shows in my work: I like knowing what happens under the hood, whether that's how a wavelet transform compresses a heartbeat or how a WebSocket room fans out a score update.</p>
+          <p>I care about the details that make software trustworthy: honest metrics, tests for the parts that matter, secrets kept out of code, and READMEs that explain <em>why</em>, not just <em>how</em>.</p>
+        </div>
+        <ul class="timeline reveal">
+          <li><span>2027</span><p><b>B.Tech, Electronics &amp; Communication Engineering</b><br>Amrita Vishwa Vidyapeetham</p></li>
+          <li><span>Now</span><p><b>Looking for</b><br>A final-semester internship building real products: full-stack, ML or both.</p></li>
+        </ul>
+      </div>
     </section>
 
     <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <p class="contact-kicker reveal">/ what's next?</p>
-      <h2 class="contact-title reveal">Get in touch</h2>
-      <p class="contact-text reveal">I'm looking for a final-semester internship in 2027, in full-stack, ML or both. If you're building something interesting, my inbox is open.</p>
-      <a class="intro-btn reveal" href="mailto:sharmavenkat765@gmail.com">Say hello</a>
+    <section id="contact" class="section container">
+      <div class="contact reveal">
+        <p class="eyebrow">05 · Contact</p>
+        <h2>Let's build something <span class="grad">worth shipping.</span></h2>
+        <p class="section-sub">The fastest way to reach me is email.</p>
+        <div class="cta-row center">
+          <a class="btn btn-primary" href="mailto:sharmavenkat765@gmail.com">sharmavenkat765@gmail.com</a>
+          <button class="btn btn-ghost" type="button" data-copy="sharmavenkat765@gmail.com">Copy email</button>
+        </div>
+        <ul class="socials">
+          <li><a href="https://github.com/venkateshsharma7" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://linkedin.com/in/venkateshvellala" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>Designed &amp; built by Venkatesh Sharma · 2026</p>
+  <footer class="footer container">
+    <span>© 2026 Venkatesh Sharma</span>
+    <span class="mono">Hand-built: HTML, CSS and a little JS, no frameworks.</span>
+    <a href="#top">Back to top ↑</a>
   </footer>
 
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="gh" viewBox="0 0 16 16"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></symbol>
-  </svg>
+  <div class="toast" role="status" aria-live="polite"></div>
   <script src="script.js" defer></script>
 </body>
 </html>
