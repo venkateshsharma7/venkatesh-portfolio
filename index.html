@@ -95,7 +95,7 @@
       <header class="section-head reveal">
         <p class="eyebrow">01 · Selected work</p>
         <h2>Things I've built and shipped</h2>
-        <p class="section-sub">Each one is open source. Every repo has a README covering the architecture, setup and the decisions behind it.</p>
+        <p class="section-sub">Explore the code behind these five projects. Four also have live demos.</p>
       </header>
 
       <div class="bento">
@@ -135,7 +135,7 @@
             <div class="balls"><i>1</i><i>4</i><i>0</i><i class="w">W</i><i>6</i><i class="now">·</i></div>
             <div class="score-foot">socket.emit('scoreUpdated')</div>
           </div>
-          <p class="small">Each match is a Socket.IO room. When the scorer records a ball, the server saves it and broadcasts the new score to every viewer, with no refresh.</p>
+          <p class="small">Each match is a Socket.IO room. One entry updates the score for every viewer and calculates batting and bowling figures. The server processes balls in order so rapid entries keep both deliveries.</p>
           <ul class="chips"><li>React</li><li>Socket.IO</li><li>Express</li><li>MongoDB</li></ul>
         </article>
 
@@ -148,10 +148,11 @@
           <div class="split">
             <div>
               <h3>Adaptive Compression with RL</h3>
+              <p class="small">The Render demo may take a moment to wake up on your first visit.</p>
               <p>A Q-learning agent that learns which wavelet compression settings to use for each sensor signal (ECG, accelerometer, temperature) out of 24 possible actions, balancing compression against reconstruction error.</p>
               <div class="metrics">
                 <div><b>12.84×</b><span>ECG compression<br>vs 10.72× best fixed</span></div>
-                <div><b>~3×</b><span>lower error on<br>smooth signals</span></div>
+                <div><b>67%</b><span>lower mean squared error on simulated temperature data<br>1.29 × 10⁻⁴ vs 3.96 × 10⁻⁴ (best fixed baseline)</span></div>
               </div>
               <ul class="chips"><li>Python</li><li>PyWavelets</li><li>Flask</li><li>React + Recharts</li><li>Docker</li></ul>
             </div>
@@ -202,7 +203,7 @@
           <div class="row-body">
             <h3>Sequence-Aware Reinforcement Learning for Adaptive L1 Cache Replacement</h3>
             <p>An L1 cache replacement policy learned with tabular Q-learning over stride, recency and frequency features, built and evaluated in a Python cache simulator. It performs up to 5% better than LRU on mixed workloads.</p>
-            <p class="paper-meta">With Valle Pardhiv Naidu and Rajesh Kannan Megalingam · 2026 International Conference on Computing Theory and Wireless Communications · <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=%22Sequence-Aware%20Reinforcement%20Learning%20for%20Adaptive%20L1%20Cache%20Replacement%22" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
+            <p class="paper-meta">With Valle Pardhiv Naidu and Rajesh Kannan Megalingam · 2026 International Conference on Computing Theory and Wireless Communications · <a href="https://ieeexplore.ieee.org/document/11583641" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
           </div>
           <ul class="chips row-chips"><li>Reinforcement learning</li><li>Computer architecture</li><li>Python</li></ul>
         </article>
@@ -211,7 +212,7 @@
           <div class="row-body">
             <h3>Fake News Detector: A Multi-Model Machine Learning Web Application for News Authenticity Verification</h3>
             <p>An end-to-end NLP pipeline using TF-IDF features and a Random Forest classifier, reaching 85–94% accuracy across datasets. It's served through a Flask inference API with multilingual preprocessing.</p>
-            <p class="paper-meta">With Swathy M · 2025 World Conference on Cutting-Edge Science and Technology · <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=%22Fake%20News%20Detector%3A%20A%20Multi-Model%20Machine%20Learning%20Web%20Application%20for%20News%20Authenticity%20Verification%22" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
+            <p class="paper-meta">With Swathy M · 2025 World Conference on Cutting-Edge Science and Technology · <a href="https://ieeexplore.ieee.org/document/11390004" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
           </div>
           <ul class="chips row-chips"><li>scikit-learn</li><li>NLP</li><li>Flask</li></ul>
         </article>
@@ -253,7 +254,7 @@
         </div>
         <ul class="timeline reveal">
           <li><span>2027</span><p><b>B.Tech, Electronics &amp; Communication Engineering</b><br>Amrita Vishwa Vidyapeetham</p></li>
-          <li><span>Now</span><p><b>Looking for</b><br>A final-semester internship building real products: full-stack, ML or both.</p></li>
+          <li><span>Now</span><p><b>Looking for</b><br>A final-semester full-stack internship where I can own a feature from its data model to its React interface. I’m especially interested in recommendation systems and real-time collaboration tools.</p></li>
         </ul>
       </div>
     </section>
