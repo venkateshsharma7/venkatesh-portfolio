@@ -128,6 +128,7 @@ b,strong{color:var(--text);font-weight:600}
 
 /* visuals */
 .viz{border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.35)}
+.viz-note{display:block;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .viz-reco{padding:16px 18px;display:grid;gap:10px;flex:1;align-content:space-evenly;min-height:150px}
 .reco-row{display:grid;grid-template-columns:96px 1fr 38px;align-items:center;gap:12px;font:13px var(--mono)}
 .reco-title{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
