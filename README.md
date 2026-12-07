@@ -4,6 +4,16 @@
 
 My personal site: featured projects, research, toolkit and contact details.
 
+## Live projects
+
+- [EcoSpray — plant health](https://ecospray-plant-health.netlify.app/)
+- [MyPOV — movie community](https://mypov.netlify.app/)
+- [CricKing 2.0 — live cricket scoring](https://cric-king2.netlify.app/)
+- [Adaptive Compression with RL](https://multirate-project.onrender.com/)
+- [AnnaDaatha — food sharing](https://annadaatha.netlify.app/)
+- [Slice of Life AI — habit tracker](https://sliceoflifeai.netlify.app/)
+- [BlinkGraph — EEG research](https://fyp-phase2-parkinsons-eeg.netlify.app/)
+
 ## Built with
 
 - Plain **HTML, CSS and vanilla JavaScript**, with no frameworks and no build step
