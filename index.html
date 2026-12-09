@@ -23,12 +23,15 @@
   <script>document.documentElement.classList.add('js')</script>
   <style>
     .viz-project{display:grid;gap:12px;min-height:145px}
-    .viz-project-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
-    .viz-project-head strong,.viz-project-value{color:var(--acc);font-size:12px}
-    .viz-reservation-bar{display:flex;gap:3px;height:9px;overflow:hidden;border-radius:99px}
-    .viz-reservation-bar span:first-child{flex:8;background:var(--grad)}
-    .viz-reservation-bar span:last-child{flex:4;background:rgba(124,247,212,.13)}
-    .viz-project-meta{display:flex;flex-wrap:wrap;gap:5px 16px;color:var(--muted);font-size:12px}
+    .viz-project-value{color:var(--acc);font-size:12px}
+    .viz-meal{display:flex;align-items:center;gap:12px}
+    .viz-meal-plate{position:relative;flex:0 0 72px;height:52px;border:1px solid rgba(124,247,212,.3);border-radius:10px;background:repeating-linear-gradient(155deg,transparent 0 6px,rgba(124,247,212,.12) 7px 8px),linear-gradient(140deg,#254e3e,#122b25)}
+    .viz-meal-idli{position:absolute;top:15px;left:10px;width:22px;height:18px;border-radius:50%;background:#ede3c9;box-shadow:10px 9px #d9ceb2,inset 0 -3px #c2b598}
+    .viz-meal-sambar{position:absolute;top:13px;right:9px;width:19px;height:19px;border:2px solid #d7b991;border-radius:50%;background:radial-gradient(circle at 38% 45%,#ffbf71 0 2px,transparent 3px),#ac5529}
+    .viz-meal-label{display:grid;gap:4px;color:var(--muted);font-size:12px}
+    .viz-meal-flow{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+    .viz-meal-flow > span{white-space:nowrap}
+    .viz-meal-flow .viz-project-value{font-size:inherit}
     .viz-scan{display:flex;align-items:center;gap:12px}
     .viz-scan-frame{position:relative;display:grid;place-items:center;flex:0 0 62px;height:62px;border:1px dashed rgba(124,247,212,.42);border-radius:8px;background:rgba(124,247,212,.06)}
     .viz-scan-leaf{width:29px;height:37px;border-radius:4px 85% 12% 85%;background:linear-gradient(132deg,var(--acc),#2f785f);transform:rotate(18deg)}
@@ -196,11 +199,15 @@
           <h3>AnnaDaatha</h3>
           <p>A community food-sharing platform where verified donors list surplus meals and recipients reserve servings for local pickup.</p>
           <p class="small">Atomic MongoDB reservations prevent double booking. Admins approve listings and confirm handovers, and active reservations unlock private pickup instructions.</p>
-          <div class="viz viz-score viz-project" role="img" aria-label="Illustrative meal listing with 12 servings, 8 reserved and 4 available">
-            <span class="viz-note">Illustrative meal listing</span>
-            <div class="viz-project-head"><span>Community meal pickup</span><strong>12 servings</strong></div>
-            <div class="viz-reservation-bar"><span></span><span></span></div>
-            <div class="viz-project-meta"><span><b class="viz-project-value">8</b> reserved</span><span>4 available</span></div>
+          <div class="viz viz-score viz-project" role="img" aria-label="Example handover of surplus idli and sambar from a verified donor. The recipient reserves a meal, then unlocks the pickup details.">
+            <span class="viz-note">Example meal handover</span>
+            <div class="viz-meal">
+              <span class="viz-meal-plate"><span class="viz-meal-idli"></span><span class="viz-meal-sambar"></span></span>
+              <div class="viz-meal-label"><strong class="viz-project-value">Idli &amp; sambar</strong><span>Surplus breakfast</span></div>
+            </div>
+            <div class="viz-meal-flow">
+              <span>Verified donor</span><span>→</span><span>Meal reserved</span><span>→</span><strong class="viz-project-value">Pickup unlocked</strong>
+            </div>
           </div>
           <ul class="chips"><li>Flask</li><li>MongoDB</li><li>Jinja</li><li>Tailwind</li></ul>
         </article>
