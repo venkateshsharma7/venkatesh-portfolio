@@ -21,6 +21,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js')</script>
+  <style>
+    .viz-project{display:grid;gap:12px;min-height:145px}
+    .viz-project-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+    .viz-project-head strong,.viz-project-value{color:var(--acc);font-size:12px}
+    .viz-reservation-bar{display:flex;gap:3px;height:9px;overflow:hidden;border-radius:99px}
+    .viz-reservation-bar span:first-child{flex:8;background:var(--grad)}
+    .viz-reservation-bar span:last-child{flex:4;background:rgba(124,247,212,.13)}
+    .viz-project-meta{display:flex;flex-wrap:wrap;gap:5px 16px;color:var(--muted);font-size:12px}
+    .viz-scan{display:flex;align-items:center;gap:12px}
+    .viz-scan-frame{position:relative;display:grid;place-items:center;flex:0 0 62px;height:62px;border:1px dashed rgba(124,247,212,.42);border-radius:8px;background:rgba(124,247,212,.06)}
+    .viz-scan-leaf{width:29px;height:37px;border-radius:4px 85% 12% 85%;background:linear-gradient(132deg,var(--acc),#2f785f);transform:rotate(18deg)}
+    .viz-scan-leaf::before{content:"";position:absolute;left:13px;top:4px;width:1px;height:30px;background:#1e5749;transform:rotate(-33deg)}
+    .viz-scan-leaf::after{content:"";position:absolute;top:9px;left:8px;width:4px;height:4px;border-radius:50%;background:#70593e;box-shadow:12px 6px #70593e,5px 15px #70593e}
+    .viz-scan-result{display:grid;gap:4px;color:var(--muted);font-size:12px}
+  </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -181,6 +196,12 @@
           <h3>AnnaDaatha</h3>
           <p>A community food-sharing platform where verified donors list surplus meals and recipients reserve servings for local pickup.</p>
           <p class="small">Atomic MongoDB reservations prevent double booking. Admins approve listings and confirm handovers, and active reservations unlock private pickup instructions.</p>
+          <div class="viz viz-score viz-project" role="img" aria-label="Illustrative meal listing with 12 servings, 8 reserved and 4 available">
+            <span class="viz-note">Illustrative meal listing</span>
+            <div class="viz-project-head"><span>Community meal pickup</span><strong>12 servings</strong></div>
+            <div class="viz-reservation-bar"><span></span><span></span></div>
+            <div class="viz-project-meta"><span><b class="viz-project-value">8</b> reserved</span><span>4 available</span></div>
+          </div>
           <ul class="chips"><li>Flask</li><li>MongoDB</li><li>Jinja</li><li>Tailwind</li></ul>
         </article>
 
@@ -193,6 +214,13 @@
           <h3>EcoSpray</h3>
           <p>Plant-health analysis that identifies leaf diseases and turns field details into clear, practical treatment guidance.</p>
           <p class="small">An EfficientNet-B0 classifier recognises 38 PlantVillage disease classes. A Flask API combines the diagnosis with damage assessment and application planning in a live dashboard.</p>
+          <div class="viz viz-score viz-project" role="img" aria-label="Illustrative leaf scan identifying tomato early blight">
+            <span class="viz-note">Illustrative leaf scan</span>
+            <div class="viz-scan">
+              <span class="viz-scan-frame"><span class="viz-scan-leaf"></span></span>
+              <div class="viz-scan-result"><strong class="viz-project-value">Tomato early blight</strong><span>Leaf image → disease classification</span></div>
+            </div>
+          </div>
           <ul class="chips"><li>PyTorch</li><li>Flask</li><li>OpenCV</li><li>MongoDB</li><li>Render</li><li>Netlify</li></ul>
         </article>
       </div>
